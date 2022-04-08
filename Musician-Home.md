@@ -1,2 +1,2 @@
 # Musician Home Page
-This is the homepage of our software architecture wiki. 
+This is the (initial) homepage of our software architecture wiki. Edits to be made.
