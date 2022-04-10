@@ -1,7 +1,20 @@
-# Naming Conventions
+# Architectrue Decomposition
+* The user will get the option to sign up or sign into the app, then their details will be saved on the database.
+* The user will interact with the tuner and the app will handle the recording function, reading in the pitch and responding with the note being played.
+* When the user plays the metronome for any bpm and time signature input, the app will execute the sound.
+* When the user uploads a music sheet pdf the app processes it then reads it out.
+* The user can request to play a midi file then the app will read the input and release a sound.
+* When the user mixes recorded sound and beats the audios will be saved in the database for later retrieval.
+* The user can access exercises that will help them with ear training.
+* The user can also use the practice tracker which the data will be saved on the database, and they can request to see their progress.
+
+![image](https://user-images.githubusercontent.com/101217071/162644421-ffb8c3ec-122a-42b9-a691-9aa414417f79.png)
+
+
+## Naming Conventions
 We will use simple naming conventions that relate to the use of the features of the app. By making use of the HTML canvas and React.js library, which is a JavaScript library, we will use the provided packages and functions that come along with it to code the features of our app, these include the use of buttons, texts, text editors and so on.
 
-# The Frontend
+## The Frontend
 The frontend section is mostly focused on the look of the app and designing the user interfaces, so the HTML canvas will be of great use here. This section requires creativity but also simplicity so that it makes it easier for the user to navigate the app.
 
 For this project we are taking into consideration the following aspects (when it comes to the look) of the app:
@@ -16,7 +29,7 @@ The navigation bar includes all the features of the app, in the form of buttons,
 ### The App Features
 All the buttons in the navigation bar have an `onClick` function which will open another screen that elaborates more on the app features mentioned above. Graphical user interfaces will be added to every feature, these interfaces include buttons, spinners and so on.
 
-# The Backend
+## The Backend
 The Backend serves as a response to the button clicks and scrolling done on the app. For the backend, we are going to use the React.js library to code the responses for the frontend features. Every user interface has a response, which will be coded using JavaScript.
 
 ### The Homepage
@@ -24,6 +37,7 @@ The homepage consists of the sign-in/sign-up page, here when the user adds their
 
 ### The Navigation Bar and App Features
 **1. The Tuner:**
+
 When the user clicks this button, the backend will open a new Activity that takes the user to a new screen with the tuner features. Additionally, the backend will handle the recording function, reading in the pitch and responding with the note being played. We will be reading in the frequencies and comparing them, so the correct note can be outputted.
 
 **2. The Metronome:**
