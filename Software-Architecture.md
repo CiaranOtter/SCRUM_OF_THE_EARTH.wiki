@@ -22,7 +22,7 @@ The Backend serves as a response to the button clicks and scrolling done on the 
 ### The Homepage
 The homepage consists of the sign-in/sign-up page, here when the user adds their information, the backend part will obtain the information from the text editors when the button is clicked and upload it onto the database. The user’s info will be saved in the database for future sign-ins.
 
-### The Navigation Bar and App Features:
+### The Navigation Bar and App Features
 **1. The Tuner:**
 When the user clicks this button, the backend will open a new Activity that takes the user to a new screen with the tuner features. Additionally, the backend will handle the recording function, reading in the pitch and responding with the note being played. We will be reading in the frequencies and comparing them, so the correct note can be outputted.
 
