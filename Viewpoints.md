@@ -32,9 +32,10 @@ An Exercise object has the attributes question, answer, and score.
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Sequence%20Diagram.png)
 
 # Physical View
-System from engineer's pov--physical distribution of the system
-> **Deployment Diagrams**
+**Deployment Description**
+
+User runs Musician App on their device which is supported by Expo Client. Expo runs the JavaScript files—including the React Native library. The server device houses the SQL Database artifact which the app uses to access user information and other files.
 
 # Scenarios
-Use case view
-> **Use Case Diagrams**
+### Use Case Diagram
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Use%20Case%20Diagram.png)
