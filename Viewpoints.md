@@ -21,8 +21,8 @@ An Exercise object has the attributes question, answer, and score.
 
 
 # Development View
-Software admin from the developer pov-- components
-> **Component Diagrams**
+### Component Diagram
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
 # Process View
 Dynamic aspects of the system-- runtime behaviour
