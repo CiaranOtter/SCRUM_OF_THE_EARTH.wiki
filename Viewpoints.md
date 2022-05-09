@@ -25,9 +25,11 @@ An Exercise object has the attributes question, answer, and score.
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
 # Process View
-Dynamic aspects of the system-- runtime behaviour
-> **Activity Diagrams**
-> **Sequence Diagrams** (We have this)
+### Activity Diagram
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Activity%20Diagram.png)
+
+### Sequence Diagram
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Sequence%20Diagram.png)
 
 # Physical View
 System from engineer's pov--physical distribution of the system
