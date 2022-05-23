@@ -45,7 +45,7 @@ and it contains the methods of:
 * `update()` - which updates the state of the tuner.
 * `componentDidMount()` - an overridden method that will request permission to record when the app has started.
 
-
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/UML%2BClass%2BDiagram%2B(2)%20(1).png)
 ### User Class
 
 The user object contains three attributes: `userID`, `password`, and `scheduleReference`, which will be stored in a SQL database. The User Class is linked to the Schedule Class on `scheduleReference` attribute.
