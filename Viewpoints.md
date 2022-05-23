@@ -61,6 +61,9 @@ An Exercise object has the attributes question, answer, and score.
 ### State Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20State%20Diagram.png)
 
+### State Diagram (Beat Maker)
+<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20State%20Diagram.png" width="625" height="550">
+
 
 # Development View
 
