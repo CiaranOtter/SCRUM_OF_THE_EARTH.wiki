@@ -78,6 +78,10 @@ The app contains three interfaces:
 ### Component Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
+### Component Diagram (Beat Maker)
+<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Component%20Diagram.png" width="700" height="500">
+
+
 # Process View
 The user will sign in to the system in order to gain access. The user will then be able to select which interface on the app they would like to use. The tuner, the metronome, the tools the settings or the practice log.
 
