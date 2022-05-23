@@ -1,10 +1,52 @@
 # Logical View
-### Class Description
-**Metronome and Tuner**
+## Class Description
+## Metronome and Tuner
 
-The Metronome and Tuner classes make use of objects and classes provided by the Expo-AV library to play sound. The `ManualTuner`, `AutomaticTuner`, and `ChromaticTuner` are all types of Tuners.
+The Metronome and Tuner classes make use of objects and classes provided by the pitchFinder, react-native-recording and react-native-sound to record,  play and detect the pitch of sound the user plays to or from the app. 
 
-**User Class**
+### Tuner
+
+The Tuner class consists of attributes:
+* `refereneceNote` - an integer value representing the middle A note as a point of reference in order to interpolate an integer based scale to classify note.
+* `Semitone` - an integer value representing the difference on the interpolated scale that represents one musical semitone.
+* `NoteName` - a list of string value that classify the name of the notes being used to map to the scale.
+
+and contains the following methods:
+* `start()` - which takes in no parameters and initialises the use of recording and the microphone, starts listening for sounds and sets a handler for in income of recorded data.
+* `getStandardFrequency` - which takes in an integer value representing a note on the interpolated scale. It returns the calculated frequency of that note with reference to the refernceNote.
+* `getCents()` - which takes in a floating point value representing frequency and an integer value representing a note that we are tuning to. it returns the accuracy of a frequency to the tuning note in musical cents.
+
+#### Manual Tuner
+The manual tuner is a sub class of tuner and should be used when the use wants to tune by their own ear rater than by microphone.
+
+the manual tuner contains the attributes:
+* `playableNotes` - which represents a list of notes that have correspond sound files that can be played back to the user.
+
+and contains the methods to play these sound file individually when needed.
+
+#### Automatic Tuner
+
+the automatic tuner is a subclass of the tuner class and should be used when the user wants to tune to a specific string. e.g when tuning to a certain string on a guitar based on standard tuning.
+
+the automatic tuner contains the attributes:
+* `TargetNote` - which is an integer value representing the desired note to be tuned to.
+
+and contains the methods of:
+* `getCents()` - which is an overridden methods for finding the value for the accuracy of the recorded frequency to the target Note in cents.
+
+#### Chromatic Tuner
+
+the chromatic tuner is a sub-class of the tuner and should be used when the user whats to find tune a note in the chromatic scale (A, A#, B, C, C#, D, D#, E, F, F#, G, G#). 
+
+The chromatic tuner contains the attributes:
+* **state** - which contains the state of the name (string),octave (integer) and frequency (float) of a recorded note.
+
+and it contains the methods of:
+* `update()` - which updates the state of the tuner.
+* `componentDidMount()` - which is an overridden method that will request permission to reord when the app has started.
+
+
+### User Class
 
 The user object contains three attributes: `userID`, `password`, and `scheduleReference`, which will be stored in a SQL database. The User Class is linked to the Schedule Class on `scheduleReference` attribute.
 
@@ -21,10 +63,26 @@ An Exercise object has the attributes question, answer, and score.
 
 
 # Development View
+
+The app contains three interfaces:
+* the `Metronome` interface - that is used to contain the metronome to keep time while playing music.
+* the `Tuner` interface - that is used to contain the tuning functionalities of the app and contains the `manual, `automatic` and `chromatic` components.
+* the `tools` interface - where the additional tools for the app such and the `pdf reader`, the `beat maker` and chord `progressions maker` are contained.
+* the `settings` interface - which allow the user to change specifications and settings for the app in order to personalise the experience
+* the `practice` interface - where the user will log their practice and notes while using the app.
+
+
 ### Component Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
 # Process View
+The user will sign in into the system in order to gain access. The user will then be able to select which interface on the app they would like to use. The tuner, the metronome, the tools the settings or the practice log.
+
+in the case that they select the tuner they can then play a sound to the app. The app will then find the dominant frequency and the pitch of that frequency. The app will then calculate the accuracy of the detected pitch to the closest note in the chromatic scale. It will then display an output to the user to indicate whether the note is sharp, flat or in tuner.
+
+in the case that the user selects the metronome:
+the user can input the desired tempo, and time signature to the app. The app will then calculate these requirements to set a time interval for the metronome. the user can press the play button. The app will then play a tap sound every interval on the calculated interval until the user presses the pause button.
+
 ### Activity Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Activity%20Diagram.png)
 
