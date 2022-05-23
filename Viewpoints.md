@@ -93,6 +93,10 @@ the user can input the desired tempo, and time signature to the app. The app wil
 ### Deployment Description
 User runs Musician App on their device which is supported by Expo Client. Expo runs the JavaScript files—including the React Native library. The server device houses the SQL Database artifact which the app uses to access user information and other files.
 
+![] (https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/PhyicalView.png)
+
 # Scenarios
+the user can interact wit the app through the metronome, tuner, tools, settings and practice log screens in order to input data into the system and receive feedback from the various functionalities of the app.
+
 ### Use Case Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Use%20Case%20Diagram.png)
