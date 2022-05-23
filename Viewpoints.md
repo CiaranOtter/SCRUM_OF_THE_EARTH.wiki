@@ -89,6 +89,9 @@ the user can input the desired tempo, and time signature to the app. The app wil
 ### Activity Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Activity%20Diagram.png)
 
+### Activity Diagram (Beat Maker)
+<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Activity%20Diagram.png" width="625" height="800">
+
 ### Sequence Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Sequence%20Diagram.png)
 
