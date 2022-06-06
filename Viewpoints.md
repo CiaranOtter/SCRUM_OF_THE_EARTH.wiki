@@ -63,7 +63,6 @@ An Exercise object has the attributes question, answer, and score.
 ### State Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20State%20Diagram.png)
 
-### State Diagram (Beat Maker)
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20State%20Diagram.png)
 
 
@@ -80,7 +79,6 @@ The app contains three interfaces:
 ### Component Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
-### Component Diagram (Beat Maker)
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Component%20Diagram.png)
 
 
@@ -95,7 +93,7 @@ the user can input the desired tempo, and time signature to the app. The app wil
 ### Activity Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Activity%20Diagram.png)
 
-### Activity Diagram (Beat Maker)
+
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Activity%20Diagram.png)
 
 ### Sequence Diagram
