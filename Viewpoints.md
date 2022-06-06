@@ -45,7 +45,7 @@ and it contains the methods of:
 * `update()` - which updates the state of the tuner.
 * `componentDidMount()` - an overridden method that will request permission to record when the app has started.
 
-## Class Diagram
+### Class Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/tuner_class_diagrams.png)
 
 ### User Class
@@ -64,7 +64,7 @@ An Exercise object has the attributes question, answer, and score.
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20State%20Diagram.png)
 
 ### State Diagram (Beat Maker)
-<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20State%20Diagram.png" width="625" height="550">
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20State%20Diagram.png)
 
 
 # Development View
@@ -81,7 +81,7 @@ The app contains three interfaces:
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Component%20Diagram.png)
 
 ### Component Diagram (Beat Maker)
-<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Component%20Diagram.png" width="700" height="500">
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Component%20Diagram.png)
 
 
 # Process View
@@ -96,7 +96,7 @@ the user can input the desired tempo, and time signature to the app. The app wil
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Activity%20Diagram.png)
 
 ### Activity Diagram (Beat Maker)
-<img src="https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Activity%20Diagram.png" width="625" height="800">
+![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Beat%20Maker%20Activity%20Diagram.png)
 
 ### Sequence Diagram
 ![](https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/Musician%20Sequence%20Diagram.png)
