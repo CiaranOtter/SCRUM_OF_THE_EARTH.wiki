@@ -45,6 +45,8 @@ and it contains the methods of:
 * `update()` - which updates the state of the tuner.
 * `componentDidMount()` - an overridden method that will request permission to record when the app has started.
 
+## Class Diagram
+https://github.com/CiaranOtter/SCRUM_OF_THE_EARTH/blob/main/wiki_images/tuner_class_diagrams.png
 
 ### User Class
 
